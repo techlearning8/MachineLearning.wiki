@@ -29,6 +29,6 @@ X to denote the space of input values, and Y to denote the space of output value
 
 **To describe the supervised learning problem slightly more formally, our goal is, given a training set, to learn a function h : X → Y so that h(x) is a “good” predictor for the corresponding value of y. For historical reasons, this function h is called a hypothesis.**  
 
-Pictorial representation:  
+**Pictorial representation of model:  **
 ![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/H6qTdZmYEeaagxL7xdFKxA_2f0f671110e8f7446bb2b5b2f75a8874_Screenshot-2016-10-23-20.14.58.png?expiry=1519344000000&hmac=zCCJubvadiwVCo2uY92Az5-CoWcAjZB4uEg82pHiIZE)
 
