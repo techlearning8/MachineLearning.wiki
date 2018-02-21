@@ -37,3 +37,5 @@ X to denote the space of input values, and Y to denote the space of output value
 Measure the accuracy of our hypothesis function by using a cost function  
 Average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.  
 ![](https://i.stack.imgur.com/O752N.png)
+
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/R2YF5Lj3EeajLxLfjQiSjg_110c901f58043f995a35b31431935290_Screen-Shot-2016-12-02-at-5.23.31-PM.png?expiry=1519344000000&hmac=frqxLrlvSpPLeZc_tsbJeG26JBXogHW9Kx22DiK3Br0)
