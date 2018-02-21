@@ -22,6 +22,7 @@ we are given a data set and already know what our correct output should look lik
 **Non- clustering**: The "Cocktail Party Algorithm", allows you to find structure in a chaotic environment. (i.e. identifying individual voices and music from a mesh of sounds at a cocktail party.
 
 ### Models and Cost Function:
+**Models**
  x(i) to denote the “input” variables  
 y(i) to denote the “output” or target variable that we are trying to predict (price)  
 (x(i),y(i)) is called a training example
@@ -32,3 +33,7 @@ X to denote the space of input values, and Y to denote the space of output value
 **Pictorial representation of model:  **
 ![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/H6qTdZmYEeaagxL7xdFKxA_2f0f671110e8f7446bb2b5b2f75a8874_Screenshot-2016-10-23-20.14.58.png?expiry=1519344000000&hmac=zCCJubvadiwVCo2uY92Az5-CoWcAjZB4uEg82pHiIZE)
 
+**Cost Function**
+Measure the accuracy of our hypothesis function by using a cost function  
+Average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.  
+`J(\theta_0, \theta_1) = \dfrac {1}{2m} \displaystyle \sum _{i=1}^m \left ( \hat{y}_{i}- y_{i} \right)^2 = \dfrac {1}{2m} \displaystyle \sum _{i=1}^m \left (h_\theta (x_{i}) - y_{i} \right)^2`
