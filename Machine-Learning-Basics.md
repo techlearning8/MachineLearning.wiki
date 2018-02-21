@@ -22,3 +22,13 @@ we are given a data set and already know what our correct output should look lik
 **Non- clustering**: The "Cocktail Party Algorithm", allows you to find structure in a chaotic environment. (i.e. identifying individual voices and music from a mesh of sounds at a cocktail party.
 
 ### Models and Cost Function:
+ x(i) to denote the “input” variables  
+y(i) to denote the “output” or target variable that we are trying to predict (price)  
+(x(i),y(i)) is called a training example
+X to denote the space of input values, and Y to denote the space of output values. In this example, X = Y = ℝ.  
+
+**To describe the supervised learning problem slightly more formally, our goal is, given a training set, to learn a function h : X → Y so that h(x) is a “good” predictor for the corresponding value of y. For historical reasons, this function h is called a hypothesis.**  
+
+Pictorial representation:  
+![](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/H6qTdZmYEeaagxL7xdFKxA_2f0f671110e8f7446bb2b5b2f75a8874_Screenshot-2016-10-23-20.14.58.png?expiry=1519344000000&hmac=zCCJubvadiwVCo2uY92Az5-CoWcAjZB4uEg82pHiIZE)
+
