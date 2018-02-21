@@ -36,4 +36,4 @@ X to denote the space of input values, and Y to denote the space of output value
 **Cost Function**
 Measure the accuracy of our hypothesis function by using a cost function  
 Average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.  
-`J(\theta_0, \theta_1) = \dfrac {1}{2m} \displaystyle \sum _{i=1}^m \left ( \hat{y}_{i}- y_{i} \right)^2 = \dfrac {1}{2m} \displaystyle \sum _{i=1}^m \left (h_\theta (x_{i}) - y_{i} \right)^2`
+![](https://i.stack.imgur.com/O752N.png)
