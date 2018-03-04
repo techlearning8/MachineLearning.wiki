@@ -35,7 +35,8 @@ sales=graphlab.SFrame('home_data.gl/')
 `
 *      Pass test data to evaluate model created in step3  
 `print sqft_model.evaluate(test_data)  
-`
+`  
+
 4. Show prediction
 *      Plot graph using test data  
 `import matplotlib.pyplot as plt  
