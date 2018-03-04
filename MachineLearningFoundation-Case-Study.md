@@ -12,7 +12,8 @@
 
 _Steps to do regression: Case Study1: Predicting house prices_
 
-1. Load data
+1. Load data  
+
 `import graphlab  
 sales=graphlab.SFrame('home_data.gl/')  
 `
