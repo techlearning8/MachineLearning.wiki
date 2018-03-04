@@ -61,7 +61,8 @@ _For repeat regression_
  
 `
 1. Compare result with simple model and adding more feature(RMSE)  
-`print sqft_model.evaluate(test_data)
+`print sqft_model.evaluate(test_data)  
+
 print my_features_model.evaluate(test_data)  
 `
 
