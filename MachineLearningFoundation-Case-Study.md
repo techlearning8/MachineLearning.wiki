@@ -26,7 +26,9 @@ sales=graphlab.SFrame('home_data.gl/')
 *     Based on feature -create regression model  
   
 `sqft_model=graphlab.linear_regression.create(train_data,target='price',features=['sqft_living'])  
-  `
+  
+  `  
+
 3. Evaluate simple model(Calculate RMSE)
 *      Calculate mean  
 `print test_data['price'].mean()  
