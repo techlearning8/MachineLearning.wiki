@@ -13,14 +13,19 @@
 _Steps to do regression: Case Study1: Predicting house prices_
 
 1. Load data
-2. Set and view the data(set cordinate/plot)
-3. Create simple regression model
+`import graphlab  
+sales=graphlab.SFrame('home_data.gl/')  
+`
+
+2. Create simple regression model
 *     Split in to training and test data
-*     Based on feature -create regression model
-4. Evaluate simple model(Calculate RMSE)
+`train_data,test_data=sales.random_split(.8,seed=0)`
+*     Based on feature -create regression model  
+`sqft_model=graphlab.linear_regression.create(train_data,target='price',features=['sqft_living'])  `
+3. Evaluate simple model(Calculate RMSE)
 *      Calculate mean
 *      Pass test data to evaluate model created in step3
-5. Show prediction
+4. Show prediction
 *      Plot graph using test data
 *      Identify the regression coefficient
 
