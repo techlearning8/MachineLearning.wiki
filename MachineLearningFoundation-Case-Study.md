@@ -21,19 +21,42 @@ sales=graphlab.SFrame('home_data.gl/')
 *     Split in to training and test data
 `train_data,test_data=sales.random_split(.8,seed=0)`
 *     Based on feature -create regression model  
-`sqft_model=graphlab.linear_regression.create(train_data,target='price',features=['sqft_living'])  `
+`sqft_model=graphlab.linear_regression.create(train_data,target='price',features=['sqft_living'])  
+  `
 3. Evaluate simple model(Calculate RMSE)
-*      Calculate mean
-*      Pass test data to evaluate model created in step3
+*      Calculate mean  
+`print test_data['price'].mean()  
+`
+*      Pass test data to evaluate model created in step3  
+`print sqft_model.evaluate(test_data)  
+`
 4. Show prediction
-*      Plot graph using test data
-*      Identify the regression coefficient
+*      Plot graph using test data  
+`import matplotlib.pyplot as plt  
+%matplotlib inline  
+plt.plot(test_data['sqft_living'],test_data['price'],'.',
+        test_data['sqft_living'],sqft_model.predict(test_data),'-')  
+  
+`
+*      Identify the regression coefficient  
+`sqft_model.get('coefficients')  
+`
 
 _For repeat regression_
-1. Use more features- Pass features in feature=['','','',''] array
-1. Set and view the data(set cordinate/plot)
-1. Build regression model with more feature
-1. Compare result with simple model and adding more feature(RMSE)
+1. Use more features- Pass features in feature=['','','',''] array  
+`my_features = ['bedrooms', 'bathrooms', 'sqft_living', 'sqft_lot', 'floors', 'zipcode']  
+`
+1. Set and view the data(set cordinate/plot)  
+`sales.show(view='BoxWhisker Plot', x='zipcode', y='price')  
+`
+1. Build regression model with more feature  
+`my_features_model = graphlab.linear_regression.create(train_data,target='price',features=my_features,validation_set=None) 
+ 
+`
+1. Compare result with simple model and adding more feature(RMSE)  
+`print sqft_model.evaluate(test_data)
+print my_features_model.evaluate(test_data)  
+`
 
 
  
