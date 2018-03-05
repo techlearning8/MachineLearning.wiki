@@ -89,3 +89,14 @@ positive & negative predictions
 **Learning curve:** More the training data ,less the test error
 
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/Capture.JPG)
+
+###Classification Summary:
+
+• Identify a classification problem and some common applications  
+• Describe decision boundaries and linear classifiers  
+• Train a classifier  
+• Measure its error  
+- Some rules of thumb for good accuracy  
+• Interpret the types of error associated with classification  
+• Describe the tradeoffs between model bias and data set size  
+• Use class probability to express degree of confidence in prediction  
