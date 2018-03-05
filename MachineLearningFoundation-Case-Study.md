@@ -80,7 +80,7 @@ positive & negative predictions
 - When many weights are non-zero: hyperplane  
 • For more general classifiers: more complicated shapes  
 
-![Training classifier](https://photos.google.com/u/2/photo/AF1QipNLjAcD6WJe0OBMI9jLOVyteHiUIMJRrnLQ1PHe)
+!(https://photos.google.com/u/2/photo/AF1QipNLjAcD6WJe0OBMI9jLOVyteHiUIMJRrnLQ1PHe)
   
 
 
