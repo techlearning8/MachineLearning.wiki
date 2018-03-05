@@ -90,6 +90,11 @@ positive & negative predictions
 
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/Capture.JPG)
 
+### Classification ML Block:  
+
+![](https://github.com/techlearning8/MachineLearning/blob/master/images/classificationMLBlock.JPG)
+
+
 ###Classification Summary:
 
 • Identify a classification problem and some common applications  
@@ -100,3 +105,4 @@ positive & negative predictions
 • Interpret the types of error associated with classification  
 • Describe the tradeoffs between model bias and data set size  
 • Use class probability to express degree of confidence in prediction  
+
