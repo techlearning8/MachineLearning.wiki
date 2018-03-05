@@ -123,6 +123,9 @@ graphlab.set_runtime_config('GRAPHLAB_DEFAULT_NUM_PYLAMBDA_WORKERS', 4)
 
 products = graphlab.SFrame('amazon_baby.gl/')`  
 
-2. 
+2. Build the word count vector for each review:  
+`products['word_count'] = graphlab.text_analytics.count_words(products['review'])`
+
+
 
 
