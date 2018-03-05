@@ -78,7 +78,8 @@ positive & negative predictions
 - When 2 weights are non-zero: line
 - When 3 weights are non-zero: plane
 - When many weights are non-zero: hyperplane  
-• For more general classifiers: more complicated shapes
+• For more general classifiers: more complicated shapes  
+
 ![Training classifier](https://photos.google.com/u/2/photo/AF1QipNLjAcD6WJe0OBMI9jLOVyteHiUIMJRrnLQ1PHe)
   
 
