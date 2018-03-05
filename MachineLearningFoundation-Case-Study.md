@@ -113,3 +113,14 @@ positive & negative predictions
 • Describe the tradeoffs between model bias and data set size  
 • Use class probability to express degree of confidence in prediction  
 
+**Case Study#2: Predict sentiments from product reviews:(Programming)**
+***
+Steps :
+**1. Load/Read the data:**
+`import graphlab  
+# Limit number of worker processes. This preserves system memory, which prevents hosted notebooks from crashing.  
+graphlab.set_runtime_config('GRAPHLAB_DEFAULT_NUM_PYLAMBDA_WORKERS', 4)  
+
+products = graphlab.SFrame('amazon_baby.gl/')`
+
+
