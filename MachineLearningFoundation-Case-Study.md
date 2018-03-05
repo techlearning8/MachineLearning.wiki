@@ -85,3 +85,7 @@ positive & negative predictions
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/mistakes.JPG)
 
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/Confusion%26Accuracy.JPG)
+
+**Learning curve:** More the training data ,less the test error
+
+![](https://github.com/techlearning8/MachineLearning/blob/master/images/Capture.JPG)
