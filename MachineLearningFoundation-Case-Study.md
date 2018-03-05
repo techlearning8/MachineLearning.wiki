@@ -86,6 +86,7 @@ positive & negative predictions
 
 ***
 **Classification of errors and accuracy:**  
+**Error= 1- accuracy**
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/Classification_errorandaccuracy.JPG)
 
 
