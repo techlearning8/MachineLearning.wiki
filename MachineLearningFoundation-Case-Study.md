@@ -69,7 +69,22 @@ print my_features_model.evaluate(test_data)
 
 Classification: Analyzing sentiments
 ***
+**Classification modelling:**
+_A (linear) classifier_:Will use training data to learn a weight . output is weighted sum of input.  
 
+Decision boundary separates
+positive & negative predictions
+• For linear classifiers:
+- When 2 weights are non-zero
+è line
+- When 3 weights are non-zero
+è plane
+- When many weights are non-zero
+è hyperplane
+• For more general classifiers
+è more complicated shapes
+
+  
 
 
 
