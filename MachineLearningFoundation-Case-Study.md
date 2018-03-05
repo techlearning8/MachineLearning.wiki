@@ -121,6 +121,8 @@ Steps :
 # Limit number of worker processes. This preserves system memory, which prevents hosted notebooks from crashing.  
 graphlab.set_runtime_config('GRAPHLAB_DEFAULT_NUM_PYLAMBDA_WORKERS', 4)  
 
-products = graphlab.SFrame('amazon_baby.gl/')`
+products = graphlab.SFrame('amazon_baby.gl/')`  
+
+2. 
 
 
