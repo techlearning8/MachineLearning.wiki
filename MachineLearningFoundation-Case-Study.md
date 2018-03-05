@@ -73,16 +73,12 @@ Classification: Analyzing sentiments
 _A (linear) classifier_:Will use training data to learn a weight . output is weighted sum of input.  
 
 Decision boundary separates
-positive & negative predictions
-• For linear classifiers:
-- When 2 weights are non-zero
-è line
-- When 3 weights are non-zero
-è plane
-- When many weights are non-zero
-è hyperplane
-• For more general classifiers
-è more complicated shapes
+positive & negative predictions  
+• For linear classifiers:  
+- When 2 weights are non-zero: line
+- When 3 weights are non-zero: plane
+- When many weights are non-zero: hyperplane  
+• For more general classifiers: more complicated shapes
 
   
 
