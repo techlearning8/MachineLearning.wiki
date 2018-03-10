@@ -153,6 +153,27 @@ sentiment_model = graphlab.logistic_classifier.create(train_data,
 **6. Evaluate the sentiment model**  
 sentiment_model.evaluate(test_data, metric='roc_curve')  
 
+**7. Applying the learned model to understand sentiment for Giraffe**  
+giraffe_reviews['predicted_sentiment'] = sentiment_model.predict(giraffe_reviews, output_type='probability')   
+giraffe_reviews.head()  
+
+**8.Sort the reviews based on the predicted sentiment and explore**  
+giraffe_reviews = giraffe_reviews.sort('predicted_sentiment', ascending=False)  
+giraffe_reviews.head()  
+   
+**9.Most positive reviews for the giraffe**  
+giraffe_reviews[0]['review']  
+giraffe_reviews[1]['review']  
+
+**10. Most negative reviews for the giraffe**  
+giraffe_reviews[-1]['review']  
+giraffe_reviews[-2]['review']  
+  
+
+
+
+
+
 
 
 
