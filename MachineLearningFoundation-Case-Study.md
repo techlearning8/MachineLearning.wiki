@@ -118,18 +118,17 @@ positive & negative predictions
 Steps :
 **1. Load/Read the data:**
 `import graphlab  
-# Limit number of worker processes. This preserves system memory, which prevents hosted notebooks from crashing.  
+**Limit number of worker processes. This preserves system memory, which prevents hosted notebooks from crashing.** 
 graphlab.set_runtime_config('GRAPHLAB_DEFAULT_NUM_PYLAMBDA_WORKERS', 4)  
 
 products = graphlab.SFrame('amazon_baby.gl/')`  
 
 **2. Build the word count vector for each review: ** 
-`products['word_count'] = graphlab.text_analytics.count_words(products['review'])`
-products['name'].show()  
+`products['word_count'] = graphlab.text_analytics.count_words(products['review'])`  
 products['name'].show()  
 
-**3. Examining the reviews for most-sold product: 'Vulli Sophie the Giraffe Teether'**
-giraffe_reviews = products[products['name'] == 'Vulli Sophie the Giraffe Teether']  
+**3. Examining the reviews for most-sold product: 'Vulli Sophie the Giraffe Teether'**  
+giraffe_reviews = products[products['name'] == 'Vulli Sophie the Giraffe Teether']    
 len(giraffe_reviews)  
 giraffe_reviews['rating'].show(view='Categorical')  
 
