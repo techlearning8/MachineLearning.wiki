@@ -123,8 +123,37 @@ graphlab.set_runtime_config('GRAPHLAB_DEFAULT_NUM_PYLAMBDA_WORKERS', 4)
 
 products = graphlab.SFrame('amazon_baby.gl/')`  
 
-2. Build the word count vector for each review:  
+**2. Build the word count vector for each review: ** 
 `products['word_count'] = graphlab.text_analytics.count_words(products['review'])`
+products['name'].show()  
+products['name'].show()  
+
+**3. Examining the reviews for most-sold product: 'Vulli Sophie the Giraffe Teether'**
+giraffe_reviews = products[products['name'] == 'Vulli Sophie the Giraffe Teether']  
+len(giraffe_reviews)  
+giraffe_reviews['rating'].show(view='Categorical')  
+
+**4. Build a sentiment classifier:**  
+products['rating'].show(view='Categorical')  
+# ignore all 3* reviews  
+products = products[products['rating'] != 3]  
+
+# positive sentiment = 4* or 5* reviews  
+products['sentiment'] = products['rating'] >=4  
+
+products.head()  
+
+**5. Train the sentiment classifier**  
+train_data,test_data = products.random_split(.8, seed=0)  
+sentiment_model = graphlab.logistic_classifier.create(train_data,
+                                                     target='sentiment',
+                                                     features=['word_count'],
+                                                     validation_set=test_data)  
+
+**6. Evaluate the sentiment model**  
+sentiment_model.evaluate(test_data, metric='roc_curve')  
+
+
 
 
 
