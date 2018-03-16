@@ -172,6 +172,9 @@ giraffe_reviews[-2]['review']
 ***
 Week 4: Clustering and Similarity
 ***
+**Document Retrieval  **
+Document Representation :   
+Bag of word model: 1. Ignore order of words 2. Count # of instances of each word in vocabluary
 
 
 
