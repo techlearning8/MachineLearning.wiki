@@ -169,6 +169,11 @@ giraffe_reviews[-1]['review']
 giraffe_reviews[-2]['review']  
   
 
+***
+Week 4: Clustering and Similarity
+***
+
+
 
 
 
