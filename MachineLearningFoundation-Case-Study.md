@@ -186,9 +186,12 @@ Identify rare words.
 Emphasize words appearing in few doc: #of docs containing w in corpus
 
 **Prioritizing important words(term frequency inverse document frequency)**  
-***Term Frequency***  : Count the number of words in current document user is reading(same as word count)  
-**Inverse document frequency**
+***Term Frequency***  : Count the number of words in current document user is reading(same as word count).The weight of a term that occurs in a document is simply proportional to the term frequency.  
+  
+**Inverse document frequency**: diminishes the weight of terms that occur very frequently in the document set and increases the weight of terms that occur rarely.
+_Example:_
 
+Consider a document containing 100 words wherein the word cat appears 3 times. The term frequency (i.e., tf) for cat is then (3 / 100) = 0.03. Now, assume we have 10 million documents and the word cat appears in one thousand of these. Then, the inverse document frequency (i.e., idf) is calculated as log(10,000,000 / 1,000) = 4. Thus, the Tf-idf weight is the product of these quantities: 0.03 * 4 = 0.12.
 
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/tfIdf.JPG)
 
