@@ -195,6 +195,14 @@ Consider a document containing 100 words wherein the word cat appears 3 times. T
 
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/tfIdf.JPG)
 
+### Retrieving similar document:  
+Input: Query article  
+Output: Most Similar article  
+Algorithm: Search over each article in corpus 
+Compute similarity(s)  
+if s>Best_s record and set Best_s=s  
+Keep list of k similar article in priority order as Output
+
 
 
 
