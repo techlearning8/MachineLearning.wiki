@@ -180,7 +180,11 @@ Multiply the each word weightage(vector) by another vector and add
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/MeasuringSimailarity.JPG)
 
 Hypothesis: If two vector multiplication is 0 it means documents are not similar. More the sum of multiplication ,more similar is the document  
-If documents are duplicated then use normalize(Sum of root of weightage)
+If documents are duplicated then use normalize(Sum of root of weightage)  
+Issue with word counts: Common words can be in document which does not make sense to measure similarity(the, player,field,goal)
+
+**Prioritizing important words(tf-idf)**  
+
 
 
 
