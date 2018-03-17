@@ -224,7 +224,11 @@ Steps:
 2. Revise cluster centers as mean of assigned observations  
 3. Repeat 1 &2 under convergence
 
-
+Programming:
+***
+Steps:
+1. Load the data  
+2. Get the word counts and Sort the word count of an article
 
 
 
