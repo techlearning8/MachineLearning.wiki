@@ -201,7 +201,9 @@ Output: Most Similar article
 Algorithm: Search over each article in corpus 
 Compute similarity(s)  
 if s>Best_s record and set Best_s=s  
-Keep list of k similar article in priority order as Output
+Keep list of k similar article in priority order as Output  
+  
+### Clustering Models and Algorithm
 
 
 
