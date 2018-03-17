@@ -204,6 +204,29 @@ if s>Best_s record and set Best_s=s
 Keep list of k similar article in priority order as Output  
   
 ### Clustering Models and Algorithm
+Clustering: No label provided, want to uncover clustering structure  
+Input: docs as vectors  
+Output: Cluster labels  
+
+_Goal: Discover group(clusters) of related articles_  
+_Multiclass classification Error: Don't know which cluster article will fall in to_    
+
+Cluster defined by: centre and shape(spread)  
+Assign observation(doc) to cluster(topic label)  : Score under cluster is higher than others  or find distance between cluster center  
+
+**K-means (a clustering algorithm)**  
+Assume:  
+Similarity metric =distance to cluster center (smaller is better)  
+
+Steps:
+0. Initialize cluster centers  
+1. Assign observations to closest cluster center  
+2. Revise cluster centers as mean of assigned observations  
+3. Repeat 1 &2 under convergence
+
+
+
+
 
 
 
