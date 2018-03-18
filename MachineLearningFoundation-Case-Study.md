@@ -228,8 +228,30 @@ Programming:
 ***
 Steps:
 1. Load the data  
-2. Get the word counts and Sort the word count of an article
-3. Compute tfidf and add tfIdf column in all documents
+`people = graphlab.SFrame('people_wiki.gl/')`  
+  
+2. Get the word counts and add the word count of an article  as column in table
+`people['word_count'] = graphlab.text_analytics.count_words(people['text'])  
+`
+3. Compute tfidf and add tfIdf column in all documents  
+`tfidf = graphlab.text_analytics.tf_idf(people['word_count'])  
+people['tfidf'] = tfidf`
+4. Compute distance between few people(based on tfidf)  
+`clinton = people[people['name'] == 'Bill Clinton']  
+beckham = people[people['name'] == 'David Beckham']  
+graphlab.distances.cosine(obama['tfidf'][0],clinton['tfidf'][0])`  
+
+5. Build and apply nearest neighbor model  
+`knn_model = graphlab.nearest_neighbors.create(people,features=['tfidf'],label='name')  
+knn_model.query(obama)`  
+
+_Practice: _
+swift = people[people['name'] == 'Taylor Swift']  
+knn_model.query(swift)
+
+
+
+
 
 
 
