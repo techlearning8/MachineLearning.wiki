@@ -229,6 +229,7 @@ Programming:
 Steps:
 1. Load the data  
 2. Get the word counts and Sort the word count of an article
+3. Compute tfidf and add tfIdf column in all documents
 
 
 
