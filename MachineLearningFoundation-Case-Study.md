@@ -251,6 +251,11 @@ swift = people[people['name'] == 'Taylor Swift']
 knn_model.query(swift)
 
 
+***
+UseCase :4 : Recommending Products
+***
+
+
 
 
 
