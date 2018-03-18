@@ -235,6 +235,7 @@ Steps:
 `
 3. Compute tfidf and add tfIdf column in all documents  
 `tfidf = graphlab.text_analytics.tf_idf(people['word_count'])  
+  
 people['tfidf'] = tfidf`
 4. Compute distance between few people(based on tfidf)  
 `clinton = people[people['name'] == 'Bill Clinton']  
