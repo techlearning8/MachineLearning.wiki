@@ -254,6 +254,9 @@ knn_model.query(swift)
 ***
 UseCase :4 : Recommending Products
 ***
+Personalization: Connect users and items  
+
+Recommendation combines global and session interest  
 
 
 
