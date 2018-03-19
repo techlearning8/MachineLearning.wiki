@@ -257,8 +257,28 @@ UseCase :4 : Recommending Products
 Personalization: Connect users and items  
 
 Recommendation combines global and session interest  
-**Building a recommender system:** 
-Simplest Approach:  Popularity
+**Building a recommender system:**   
+1. Simplest Approach:  Popularity  
+Rank by global popularity  
+Limitation: No personalization  
+
+**Add personalization using classification:**  
+**Pros**:  
+Personalized: Considers user info & purchase history  
+Feature can capture context: What I just saw,time of the day
+User history: Age of user
+**Limitation:**  
+Features not available  
+**2. People who bought this also bought  **
+_CO-occurrence matrix_  
+Matrix C: 
+store #users who bought both items i & j
+- (# items x # items)matrix
+- Symmetric :#purchasing i & j same as # for j & i (Cij=Cji)
+
+
+
+
 
 
 
