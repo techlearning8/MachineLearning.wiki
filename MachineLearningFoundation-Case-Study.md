@@ -257,6 +257,8 @@ UseCase :4 : Recommending Products
 Personalization: Connect users and items  
 
 Recommendation combines global and session interest  
+**Building a recommender system:** 
+Simplest Approach:  Popularity
 
 
 
