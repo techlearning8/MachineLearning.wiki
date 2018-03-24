@@ -287,6 +287,14 @@ Larger vector(value) in case of agreement . Smaller value of vector multiplicati
 Performmance metric for recommender system:
 1. Classification accuracy  
 2. Precision(liked & shown)  
+3. Recommend everything: Precision is smallest(Recall=1)
+4. Optimal recommender is the fix for recommend everything(Recall=1 &Precision=1)
+5. Precision recall curve: Vary threshold on # of items(For each setting calculate recall and precision)
+
+Flow chart: 
+
+![](https://github.com/techlearning8/MachineLearning/blob/master/images/FLowChart_RecommenderSystem.JPG)
+
 
 
 
