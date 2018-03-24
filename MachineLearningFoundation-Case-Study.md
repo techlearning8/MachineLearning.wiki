@@ -277,6 +277,12 @@ store #users who bought both items i & j
 - Symmetric :#purchasing i & j same as # for j & i (Cij=Cji)
 
 
+***
+Matrix completion task:  
+Rating(u,v) is the recommendation- product of two vectors
+where u is user and v is movie
+
+
 
 
 
