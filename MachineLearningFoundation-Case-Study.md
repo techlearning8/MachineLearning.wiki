@@ -283,6 +283,13 @@ Rating(u,v) is the recommendation- product of two vectors
 where u is user and v is movie  
 Larger vector(value) in case of agreement . Smaller value of vector multiplication in case of disareement
 
+***
+Performmance metric for recommender system:
+1. Classification accuracy  
+2. Precision(liked & shown)  
+
+
+
 
 
 
