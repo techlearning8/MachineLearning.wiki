@@ -275,6 +275,8 @@ Matrix C:
 store #users who bought both items i & j
 - (# items x # items)matrix
 - Symmetric :#purchasing i & j same as # for j & i (Cij=Cji)
+Limitation: no history
+
 
 
 ***
@@ -285,11 +287,13 @@ Larger vector(value) in case of agreement . Smaller value of vector multiplicati
 
 ***
 Performmance metric for recommender system:
-1. Classification accuracy  
+1. Classification accuracy (liked vs. not liked) 
 2. Precision(liked & shown)  
 3. Recommend everything: Precision is smallest(Recall=1)
 4. Optimal recommender is the fix for recommend everything(Recall=1 &Precision=1)
 5. Precision recall curve: Vary threshold on # of items(For each setting calculate recall and precision)
+Recall=no.of item like & shown(intersection)/No. of items liked
+Precision= no.of items liked & no.of items recommended(intersection)/no. of total recommended items
 
 Flow chart: 
 
