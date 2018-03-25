@@ -314,7 +314,7 @@ Graph representation of classifier (useful for defining neural networks)
 
 > An input of zero is an edge case: there is no hard and fast rule as to whether the perceptron should output 0 or 1. Each implementation should pick one way and output the same value for all inputs of zero.
 
-
+![](https://github.com/techlearning8/MachineLearning/blob/master/images/St_Image_Classification.JPG)
 
 
 
