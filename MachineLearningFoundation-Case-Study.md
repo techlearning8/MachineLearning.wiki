@@ -305,7 +305,16 @@ Flow chart:
 
 ***
 
-## Deep Learning- Searching for Images
+## Deep Learning- Searching for Images  
+**Visual Product recomender**  
+_Features are key part f machine learning_  
+Neural networks-->Non linear representation of data    
+Graph representation of classifier (useful for defining neural networks)  
+![](https://github.com/techlearning8/MachineLearning/blob/master/images/graph_classified_NW.JPG)
+
+> An input of zero is an edge case: there is no hard and fast rule as to whether the perceptron should output 0 or 1. Each implementation should pick one way and output the same value for all inputs of zero.
+
+
 
 
 
