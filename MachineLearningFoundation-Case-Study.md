@@ -316,6 +316,20 @@ Graph representation of classifier (useful for defining neural networks)
 
 ![](https://github.com/techlearning8/MachineLearning/blob/master/images/St_Image_Classification.JPG)
 
+**Image classification using Deep Learning Features**  
+1. Load the data  
+`import graphlab  
+image_train=graphlab.SFrame('image_train_data/')
+image_test=graphlab.SFrame('image_test_data/')  
+graphlab.canvas.set_target('ipynb')`  
+2. Train the classifier  
+`deep_features_model=graphlab.logistic_classifier.create(image_train,features=['deep_features'],target='label')  
+`  
+3.Apply deep features model to first few images of test set  
+`deep_features_model.predict(image_test[0:3])`  
+4. Evaluate the accuracy  
+`deep_features_model.evaluate(image_test)`
+
 
 
 
