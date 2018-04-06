@@ -4,6 +4,15 @@ Define best fit line by metric- > goodness of fit
 **Optimization technique(method) for goodness of fit:**  
 _GRADIENT DESCENT :_ minimize intercept and slope(lower is better). Fnd out best intercept and slope  
 _Get estimated parameters- interpret and use to form predictions_
+
+ 
+***Case Study in predicting house price  
+**Regression Fundamentals**  
+* Data  
+* Model  
+* Task  
+
+
   
 ### Module#2: Multiple Regression  
     Fit more complex relationship than just a line  
