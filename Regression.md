@@ -6,7 +6,9 @@ _GRADIENT DESCENT :_ minimize intercept and slope(lower is better). Fnd out best
 _Get estimated parameters- interpret and use to form predictions_
 
  
-***Case Study in predicting house price  
+Case Study in predicting house price  
+***
+
 **Regression Fundamentals**  
 * Data  : input i.e sqft(x1),output i.e sale price(y1)
 * Model  : Expected relationship between input and output (yi=f(xi)) 
