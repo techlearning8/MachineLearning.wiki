@@ -10,10 +10,13 @@ _Get estimated parameters- interpret and use to form predictions_
     Incorporate more inputs(features), eg: squarefeet,bathroom,year of built  
   
 ###  Module#3: Assessing Performance  
-Define - Measure of error:  
+|Define - Measure of error:  
 1. Training error
 1. Test error
-1. True(generalization)
+1. True(generalization)  
+  
+Bias-variance tradeoff: 
+
   
 
     
