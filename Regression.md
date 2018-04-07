@@ -17,7 +17,12 @@ Cost of using a given line( Residual sum of square- sum of errors): RSS(wo,w1)
 Find best fit line : Minimize cost over all possible w0,w1  
 
 ***
-Interpreting the fitted line:  
+Interpreting the coefficient:
+y=w0 +w1x
+
+Note: magnitude depends on units of both features and observations.
+
+
 
 
 
