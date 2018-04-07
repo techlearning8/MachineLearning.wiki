@@ -12,7 +12,18 @@ Case Study in predicting house price
 **Regression Fundamentals**  
 * Data  : input i.e sqft(x1),output i.e sale price(y1)
 * Model  : Expected relationship between input and output (yi=f(xi)) 
-* Task  : 
+* Task  :   
+Cost of using a given line( Residual sum of square- sum of errors): RSS(wo,w1)  
+Find best fit line : Minimize cost over all possible w0,w1  
+
+***
+Interpreting the fitted line:  
+
+
+
+
+
+
 
 
   
