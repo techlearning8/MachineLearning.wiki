@@ -1,4 +1,6 @@
-# Week1: 
+Content Summary
+***
+
 
 ### Module#1: Simple Regression  
     Input and just fit a line to data  
@@ -56,7 +58,7 @@ Lasso total cost= measure of fit + (different) measure of model complexity
 _Lasso cost knocks out certain features_  
 Optimization method to use: Coordinate descent algorithm  
 
-###Module#6: Nearest Neighbor 
+### Module#6: Nearest Neighbor 
 Identify similar houses  
   
 Kernel Regression:  Identify average of most similar items  
