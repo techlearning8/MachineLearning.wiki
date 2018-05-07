@@ -2,7 +2,7 @@ Content Summary
 ***
 
 
-### Module#1: Simple Regression  
+### Module#1: Simple Regression  .  [Link to detail - Simple Regression](http://www.evernote.com/l/AYubjK6xVkZN5KZETgXHk3njllIVAwADo-E/)
     Input and just fit a line to data  
 Define best fit line by metric- > goodness of fit  
 **Optimization technique(method) for goodness of fit:**  
